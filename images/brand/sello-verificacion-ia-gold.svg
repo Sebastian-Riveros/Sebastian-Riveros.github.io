@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="54" fill="#1C0428" stroke="#E5A93C" stroke-width="3" stroke-dasharray="4 2"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#00D09C" stroke-width="2"/>
+  <!-- Central Star -->
+  <polygon points="60,24 64,36 77,36 66,44 70,56 60,48 50,56 54,44 43,36 56,36" fill="#E5A93C"/>
+  <text x="60" y="74" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="10" font-weight="900" text-anchor="middle" letter-spacing="1">VERIFIED</text>
+  <text x="60" y="87" fill="#00D09C" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="8.5" font-weight="800" text-anchor="middle" letter-spacing="0.8">IA 2026</text>
+  <text x="60" y="98" fill="#E5A93C" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="5.5" font-weight="700" text-anchor="middle" letter-spacing="0.5">ACREDITACIÓN</text>
+</svg>

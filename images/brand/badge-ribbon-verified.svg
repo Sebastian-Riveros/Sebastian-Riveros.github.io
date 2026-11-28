@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 32" width="420" height="32">
+  <defs>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D09C" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E6007A" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="30" rx="15" fill="url(#ribbonGrad)" stroke="#00D09C" stroke-width="1.2"/>
+  <text x="210" y="20" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1.5" text-transform="uppercase" fill="#00D09C" text-anchor="middle">
+    CERTIFICACIÓN OFICIAL DE COMPETENCIAS EN IA &bull; EMISIÓN REGISTRADA
+  </text>
+</svg>

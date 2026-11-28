@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 54" width="220" height="54">
+  <defs>
+    <filter id="shadowPillLight" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1F062E" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <!-- Background Capsule Light -->
+  <rect x="2" y="2" width="216" height="50" rx="25" fill="#FFFFFF" stroke="#009E76" stroke-opacity="0.3" stroke-width="1.8" filter="url(#shadowPillLight)"/>
+  
+  <!-- AI Spark Icon (Dark mint / plum) -->
+  <g transform="translate(18, 15)" stroke="#009E76" stroke-width="2.8" stroke-linecap="round">
+    <line x1="12" y1="2" x2="12" y2="5"/>
+    <line x1="12" y1="19" x2="12" y2="22"/>
+    <line x1="2" y1="12" x2="5" y2="12"/>
+    <line x1="19" y1="12" x2="22" y2="12"/>
+    <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"/>
+    <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"/>
+    <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"/>
+    <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"/>
+  </g>
+  
+  <!-- Typography -->
+  <text x="52" y="32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.8" fill="#1F062E">RIVEROS</text>
+  <text x="135" y="32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="0.8" fill="#009E76">&amp; Co.</text>
+</svg>

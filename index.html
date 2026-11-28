@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,17 +8,37 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/placeholder.css">
     <link rel="stylesheet" href="css/hero-custom.css">
+    <link rel="stylesheet" href="css/brand-tokens.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/corporate-theme.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <!-- Navegación -->
     <header>
         <nav class="navbar">
             <div class="container">
                 <div class="logo">
-                    <a href="#home">RIVEROS<span>& Co.</span></a>
-                </div>                           
+                    <a href="#home" class="brand-pill-logo">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D09C" stroke-width="2.8"
+                            stroke-linecap="round">
+                            <line x1="12" y1="2" x2="12" y2="5" />
+                            <line x1="12" y1="19" x2="12" y2="22" />
+                            <line x1="2" y1="12" x2="5" y2="12" />
+                            <line x1="19" y1="12" x2="22" y2="12" />
+                            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05" />
+                            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07" />
+                            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95" />
+                            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93" />
+                        </svg>
+                        <span class="brand-name-main">RIVEROS</span>
+                        <span class="brand-name-accent">&amp; Co.</span>
+                    </a>
+                </div>
                 <div class="nav-toggle" id="navToggle">
                     <span></span>
                     <span></span>
@@ -32,20 +53,31 @@
                     <li><a href="#contact" class="nav-link">Contacto</a></li>
                     <li><a href="blog/blog_landing_page.html" class="nav-link">Data Science Blog</a></li>
                 </ul>
+            </div>
         </nav>
     </header>
 
     <!-- Sección de Inicio -->
     <section id="home" class="hero">
-        <div class="container">
+        <img src="images/brand/bg-tech-waves.svg" alt="" aria-hidden="true"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; opacity: 0.45; z-index: 0;">
+        <div class="container" style="position: relative; z-index: 1;">
             <div class="hero-content">
                 <h1 class="signature-name">Riveros & Co.</h1>
-                <p class="profession-title">Data Solutions | Business Intelligence</p>
-                <p style="color: white; font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9;">
-                Transformamos el caos de tus datos en decisiones estratégicas automáticas.</p>
+                <p class="profession-title">Data Solutions | Business Intelligence &amp; IA Aplicada</p>
+                <p
+                    style="color: white; font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.92; max-width: 720px; margin-left: auto; margin-right: auto;">
+                    Ciencia de Datos, Business Intelligence e IA Aplicada para empresas que deciden con evidencia.</p>
                 <div class="hero-buttons">
                     <a href="#consulting" class="btn btn-primary">Servicios de Consultoría</a>
                     <a href="#projects" class="btn btn-secondary">Ver Portafolio Técnico</a>
+                </div>
+                <div class="hero-credentials">
+                    <span>Data Science &amp; ML</span>
+                    <span class="dot">&bull;</span>
+                    <span>Gobernanza Ley N° 21.719</span>
+                    <span class="dot">&bull;</span>
+                    <span>Consultoría B2B Chile</span>
                 </div>
             </div>
         </div>
@@ -63,10 +95,15 @@
                     <img src="images/profile.jpg" alt="Sebastián Riveros Salas" id="profile-image">
                 </div>
                 <div class="about-text">
-                    <h3>Data Scientist & Solucionador de Problemas</h3>
-                    <p>Soy Sebastián Riveros y fundé Riveros & Co. para ayudar a negocios a dejar de adivinar y empezar a decidir con datos. Mi enfoque combina el rigor científico con una visión pragmática del negocio. No solo trabajo con código y modelos; trabajo con el corazón de tu negocio. </p>
-                    <p>Mi experiencia en asesoría corporativa y en proyectos de consultoría me ha enseñado que el valor de los datos no está en la complejidad del algoritmo, sino en la claridad de la decisión que permiten tomar. Mi misión es que en la Región de Coquimbo y en todo Chile, las organizaciones dejen de 'adivinar' y empiecen a crecer con certeza técnica.</p>
-                        <div class="about-details">
+                    <h3>Data Scientist &bull; MBA en Dirección General y Transformación Digital &bull; Sociólogo</h3>
+                    <p>Soy Sebastián Riveros, fundador de Riveros &amp; Co. Combino el rigor estadístico y el Machine
+                        Learning con una visión estratégica de negocios (MBA) y comprensión organizacional (Sociología)
+                        para transformar datos dispersos en ventajas competitivas medibles.</p>
+                    <p>Mi experiencia en asesoría corporativa me ha demostrado que el verdadero valor analítico no
+                        radica en la complejidad del algoritmo, sino en la claridad de la decisión ejecutiva que
+                        habilita. Mi misión es consolidar una cultura de decisiones basadas en evidencia en la Región de
+                        Coquimbo y en todo Chile.</p>
+                    <div class="about-details">
                         <div class="detail">
                             <i class="fas fa-graduation-cap"></i>
                             <span>Formación en Data Science</span>
@@ -89,56 +126,108 @@
             </div>
         </div>
     </section>
-    <section id="consulting" class="consulting" style="background-color: #f9f9f9; padding: 80px 0;">
-    <div class="container">
-        <div class="section-header">
-            <h2>Servicios de Consultoría</h2>
-            <div class="underline"></div>
-            <p style="text-align: center; max-width: 700px; margin: 20px auto;">Ayudo a dueños de negocios y organizaciones a recuperar el control de su información y ahorrar horas de trabajo manual.</p>
+    <!-- Caso de Éxito Comprobado -->
+    <section id="case-study" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Caso de Éxito Comprobado</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="case-study-box">
+                <span class="case-study-badge">Construcción e Inmobiliaria &bull; AV Construcciones Ltda. — La
+                    Serena</span>
+                <h3 style="font-size: 1.65rem; color: #FFFFFF; margin-bottom: 14px;">Transformación Operativa con IA
+                    Aplicada y Gobernanza de Datos</h3>
+                <p style="color: #D3C6DE; line-height: 1.7; max-width: 900px;">
+                    Implementación de un Programa Integral de IA Aplicada, Arquitectura de Skills departamentales,
+                    Simulador de Embudo Comercial y Anonimización Local de Datos Sensibles para proteger la información
+                    estratégica de la compañía.
+                </p>
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-value">-70% tiempo</div>
+                        <div class="kpi-label">en consolidación de reportes ejecutivos</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-value">4 áreas clave</div>
+                        <div class="kpi-label">intervenidas: Gerencia, Operaciones, Comercial y RRHH</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-value">100% resguardo local</div>
+                        <div class="kpi-label">alineado con la Ley N° 21.719 de Protección de Datos</div>
+                    </div>
+                </div>
+            </div>
         </div>
-        
-        <div class="projects-grid"> <div class="project-card">
-                <div class="project-content">
-                    <div style="font-size: 2.5rem; color: #2ecc71; margin-bottom: 1rem;"><i class="fas fa-chart-pie"></i></div>
-                    <h3>Dashboard de Supervivencia</h3>
-                    <p>Centralizo tus ventas, gastos y flujo de caja en un solo tablero automático en Looker Studio. Semáforos visuales para que sepas exactamente dónde estás ganando plata.</p>
-                    <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
-                        <li><i class="fas fa-check" style="color: #2ecc71;"></i> Actualización automática</li>
-                        <li><i class="fas fa-check" style="color: #2ecc71;"></i> Acceso desde tu celular</li>
-                    </ul>
-                    <a href="https://wa.me/+56992739909" class="btn btn-secondary" style="width: 100%;">Consultar por este servicio</a>
-                </div>
+    </section>
+
+    <section id="consulting" class="consulting" style="padding: 80px 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Servicios de Consultoría</h2>
+                <div class="underline"></div>
+                <p style="text-align: center; max-width: 720px; margin: 20px auto;">Arquitectura de soluciones B2B
+                    diseñada para escalar la madurez analítica, automatizar operaciones y asegurar el cumplimiento
+                    normativo.</p>
             </div>
 
-            <div class="project-card">
-                <div class="project-content">
-                    <div style="font-size: 2.5rem; color: #3498db; margin-bottom: 1rem;"><i class="fas fa-robot"></i></div>
-                    <h3>Automatización de Procesos</h3>
-                    <p>¿Pierdes horas en Excel? Desarrollo scripts en Python para conectar tus sistemas (POS, Bancos, RRHH) y eliminar el ingreso manual de datos.</p>
-                    <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
-                        <li><i class="fas fa-check" style="color: #3498db;"></i> Ahorro de +5 horas semanales</li>
-                        <li><i class="fas fa-check" style="color: #3498db;"></i> Reducción de errores humanos</li>
-                    </ul>
-                    <a href="https://wa.me/+56992739909" class="btn btn-secondary" style="width: 100%;">Automatizar mi negocio</a>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <span class="consulting-level-badge">Nivel 1</span>
+                        <div style="font-size: 2.3rem; color: #00D09C; margin-bottom: 1rem;"><i
+                                class="fas fa-microchip"></i></div>
+                        <h3>IA Aplicada, Automatización y Gobernanza</h3>
+                        <p>Programas corporativos de IA por departamento, automatización de flujos en Python y Google
+                            Workspace, y protocolos de privacidad alineados con la Ley N° 21.719.</p>
+                        <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
+                            <li><i class="fas fa-check" style="color: #00D09C;"></i> Arquitectura de Skills
+                                departamentales</li>
+                            <li><i class="fas fa-check" style="color: #00D09C;"></i> Anonimización y resguardo local
+                            </li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary" style="width: 100%;">Solicitar Propuesta</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <span class="consulting-level-badge">Nivel 2</span>
+                        <div style="font-size: 2.3rem; color: #00B4D8; margin-bottom: 1rem;"><i
+                                class="fas fa-chart-line"></i></div>
+                        <h3>Data Science, BI Ejecutivo y Analítica Predictiva</h3>
+                        <p>Tableros gerenciales automatizados (Power BI / Looker Studio), modelos predictivos de costos,
+                            demanda o fuga de clientes, y testeo estadístico de hipótesis.</p>
+                        <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
+                            <li><i class="fas fa-check" style="color: #00B4D8;"></i> Reportería ejecutiva en tiempo real
+                            </li>
+                            <li><i class="fas fa-check" style="color: #00B4D8;"></i> Modelamiento predictivo aplicado
+                            </li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary" style="width: 100%;">Explorar Soluciones BI</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <span class="consulting-level-badge"
+                            style="color: #E6007A; border-color: rgba(230, 0, 122, 0.35); background: rgba(230, 0, 122, 0.12);">Diagnóstico
+                            Inicial</span>
+                        <div style="font-size: 2.3rem; color: #E6007A; margin-bottom: 1rem;"><i
+                                class="fas fa-sitemap"></i></div>
+                        <h3>Auditoría &amp; Hoja de Ruta de Datos</h3>
+                        <p>Diagnóstico técnico de madurez de datos, evaluación de integración entre ERP y planillas
+                            operativas, y diseño de arquitectura escalable orientada a ROI.</p>
+                        <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
+                            <li><i class="fas fa-check" style="color: #E6007A;"></i> Evaluación de calidad e integridad
+                            </li>
+                            <li><i class="fas fa-check" style="color: #E6007A;"></i> Roadmap técnico priorizado</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-secondary" style="width: 100%;">Agendar Auditoría</a>
+                    </div>
                 </div>
             </div>
-
-            <div class="project-card">
-                <div class="project-content">
-                    <div style="font-size: 2.5rem; color: #e67e22; margin-bottom: 1rem;"><i class="fas fa-search-dollar"></i></div>
-                    <h3>Diagnóstico de Datos</h3>
-                    <p>Analizo la salud actual de tus datos y te entrego una hoja de ruta técnica para que tu negocio sea escalable y basado en evidencia.</p>
-                    <ul style="list-style: none; padding: 0; margin: 15px 0; font-size: 0.9rem;">
-                        <li><i class="fas fa-check" style="color: #e67e22;"></i> Identificación de fugas</li>
-                        <li><i class="fas fa-check" style="color: #e67e22;"></i> Hoja de ruta estratégica</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-secondary" style="width: 100%;">Agendar Auditoría</a>
-                </div>
-            </div>
-
         </div>
-    </div>
-    
     </section>
     <!-- Sección de Proyectos -->
     <section id="projects" class="projects">
@@ -148,65 +237,55 @@
                 <div class="underline"></div>
             </div>
             <div class="projects-grid">
-                <!-- Proyecto 1 -->
+                <!-- Proyecto 1 (Corporativo): Fraude TEF -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/prestamo.jpg" alt="Proyecto de Préstamos Bancarios" id="project1-placeholder">
+                        <img src="images/frauddetection.png" alt="Detección de Fraude en Transferencias Electrónicas"
+                            id="project5-placeholder">
                     </div>
                     <div class="project-content">
-                        <h3>Modelo de Clasificación para Préstamos Bancarios</h3>
-                        <p>Desarrollo de un modelo híbrido de machine learning basado en un enfoque cost-sensitive learning y estadístico probabilístico para predecir la aprobación de préstamos bancarios.</p>
+                        <h3>Detección de Fraude en Transferencias Electrónicas (TEF Chile)</h3>
+                        <p>Identificación de fraude financiero en transferencias electrónicas mediante modelos de
+                            Machine Learning sobre datos altamente desbalanceados.</p>
+                        <div class="project-tags">
+                            <span>Scikit-Learn</span>
+                            <span>Python</span>
+                            <span>Fraud Detection</span>
+                        </div>
+                        <a href="projects/fraud-detection.html" class="btn btn-secondary project-btn">Ver Detalles</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 (Corporativo): Riesgo Crediticio -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/prestamo.jpg"
+                            alt="Modelo de Clasificación Cost-Sensitive para Riesgo Crediticio"
+                            id="project1-placeholder">
+                    </div>
+                    <div class="project-content">
+                        <h3>Modelo de Clasificación Cost-Sensitive para Riesgo Crediticio</h3>
+                        <p>Modelo híbrido de Machine Learning basado en aprendizaje sensible al costo y estadística
+                            probabilística para optimizar decisiones de aprobación crediticia.</p>
                         <div class="project-tags">
                             <span>Clasificación</span>
                             <span>Python</span>
-                            <span>Scikit-learn</span>
+                            <span>Cost-Sensitive</span>
                         </div>
                         <a href="projects/loan-prediction.html" class="btn btn-secondary project-btn">Ver Detalles</a>
                     </div>
                 </div>
-                
-                <!-- Proyecto 2 -->
+
+                <!-- Proyecto 3 (Corporativo): SQL y Python -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/casas_prediccion.jpg" alt="Proyecto de Predicción de Viviendas" id="project2-placeholder">
+                        <img src="images/sql.jpg" alt="Arquitectura e Integridad de Datos con SQL y Python"
+                            id="project4-placeholder">
                     </div>
                     <div class="project-content">
-                        <h3>Predicción del Valor de Viviendas (EE.UU)</h3>
-                        <p>Análisis y desarrollo de modelos lineales para la predicción del valor de viviendas en Maryland, utilizando técnicas de webscraping y feature engineering.</p>
-                        <div class="project-tags">
-                            <span>Regresión</span>
-                            <span>Webscraping</span>
-                            <span>Feature Engineering</span>
-                        </div>
-                        <a href="projects/house-prediction.html" class="btn btn-secondary project-btn">Ver Detalles</a>
-                    </div>
-                </div>
-                
-                <!-- Proyecto 3 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/spacex.jpg" alt="Proyecto de SpaceX" id="project3-placeholder">
-                    </div>
-                    <div class="project-content">
-                        <h3>Clasificación de Aterrizajes de Cohetes Falcon 9</h3>
-                        <p>Desarrollo de modelos predictivos para clasificar el éxito o fracaso del aterrizaje de los cohetes Falcon 9 de SpaceX, basado en datos históricos y análisis geolocalizado.</p>
-                        <div class="project-tags">
-                            <span>Clasificación</span>
-                            <span>Análisis Espacial</span>
-                            <span>Visualización</span>
-                        </div>
-                        <a href="projects/spacex-landing.html" class="btn btn-secondary project-btn">Ver Detalles</a>
-                    </div>
-                </div>
-                
-                <!-- Proyecto 4 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/sql.jpg" alt="Proyecto SQL y Python" id="project4-placeholder">
-                    </div>
-                    <div class="project-content">
-                        <h3>Manipulación de Datos con SQL y Python</h3>
-                        <p>Gestión avanzada de datos de RRHH de Veterinaria mediante consultas SQL complejas, procedimientos almacenados y transacciones ACID para garantizar la integridad de los datos.</p>
+                        <h3>Arquitectura e Integridad de Datos con SQL y Python</h3>
+                        <p>Gestión avanzada de datos corporativos mediante consultas SQL complejas, procedimientos
+                            almacenados y transacciones ACID para garantizar integridad operacional.</p>
                         <div class="project-tags">
                             <span>SQL</span>
                             <span>Python</span>
@@ -215,25 +294,50 @@
                         <a href="projects/sql-python.html" class="btn btn-secondary project-btn">Ver Detalles</a>
                     </div>
                 </div>
-          
-            <!-- Proyecto 5 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/frauddetection.png" alt="Proyecto Deteccion Fraude" id="project5-placeholder">
-                    </div>
-                    <div class="project-content">
-                        <h3>Detección de Fraude Asociados a TEF</h3>
-                        <p>Identificación de Fraude en Transferencias electrónicas en Chile.</p>
-                        <div class="project-tags">
-                            <span>Scikit-Learn</span>
-                            <span>Python</span>
-                            <span>Machine Learning</span>
-                            <span>Fraud_Detection</span>
+            </div>
+
+            <!-- Bloque Secundario Colapsable: I+D y Modelamiento Experimental -->
+            <details class="rd-experimental">
+                <summary>I+D y Modelamiento Experimental (2 proyectos académicos)</summary>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/casas_prediccion.jpg" alt="Proyecto de Predicción de Viviendas"
+                                id="project2-placeholder">
                         </div>
-                        <a href="projects/fraud-detection.html" class="btn btn-secondary project-btn">Ver Detalles</a>
+                        <div class="project-content">
+                            <h3>Predicción del Valor de Viviendas en Maryland (EE.UU.)</h3>
+                            <p>Análisis y desarrollo de modelos lineales para la predicción del valor de viviendas en
+                                Maryland, utilizando técnicas de webscraping y feature engineering.</p>
+                            <div class="project-tags">
+                                <span>Regresión</span>
+                                <span>Webscraping</span>
+                                <span>Feature Engineering</span>
+                            </div>
+                            <a href="projects/house-prediction.html" class="btn btn-secondary project-btn">Ver
+                                Detalles</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/spacex.jpg" alt="Proyecto de SpaceX" id="project3-placeholder">
+                        </div>
+                        <div class="project-content">
+                            <h3>Clasificación de Aterrizajes de Cohetes Falcon 9</h3>
+                            <p>Desarrollo de modelos predictivos para clasificar el éxito o fracaso del aterrizaje de
+                                los cohetes Falcon 9 de SpaceX, basado en datos históricos y análisis geolocalizado.</p>
+                            <div class="project-tags">
+                                <span>Clasificación</span>
+                                <span>Análisis Espacial</span>
+                                <span>Visualización</span>
+                            </div>
+                            <a href="projects/spacex-landing.html" class="btn btn-secondary project-btn">Ver
+                                Detalles</a>
+                        </div>
                     </div>
                 </div>
-            </div>
+            </details>
         </div>
     </section>
 
@@ -268,7 +372,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="skills-category">
                     <h3>Herramientas y Frameworks</h3>
                     <div class="skills-grid">
@@ -310,7 +414,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="skills-category">
                     <h3>Áreas de Especialización</h3>
                     <div class="skills-grid">
@@ -365,26 +469,32 @@
             </div>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>¡Hablemos!</h3>
-                    <p>Estoy interesado en oportunidades de colaboración en proyectos de Data Science. Si tienes alguna pregunta o propuesta, no dudes en contactarme.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-user"></i>
-                            <span>Sebastián Riveros S.</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>sebastiansalas440@gmail.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Región de Coquimbo, Chile</span>
+                    <div>
+                        <h3>¡Hablemos!</h3>
+                        <p class="contact-info-intro">¿Listo para transformar los datos de tu organización en ventajas
+                            competitivas? Conversemos sobre proyectos de Data Science, Business Intelligence o programas
+                            corporativos de IA.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-user"></i>
+                                <span>Sebastián Riveros S.</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>sebastiansalas440@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Región de Coquimbo, Chile</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/sebastian-riveros-salas" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/Sebastian-Riveros" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.kaggle.com/sebastinriverossalas" class="social-link" target="_blank"><i class="fab fa-kaggle"></i></a>
+                    <div>
+                        <div class="availability-box">
+                            <h4>Disponibilidad y Modalidad</h4>
+                            <p>Diagnóstico inicial de 20 min sin costo &bull; Modalidad presencial en Coquimbo/La Serena
+                                y remota en todo Chile.</p>
+                        </div>
                     </div>
                 </div>
                 <div class="contact-form">
@@ -411,20 +521,43 @@
             </div>
         </div>
     </section>
-    
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <a href="#home">RIVEROS<span>& Co.</span></a>
+                    <a href="#home" class="brand-pill-logo">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D09C" stroke-width="2.8"
+                            stroke-linecap="round">
+                            <line x1="12" y1="2" x2="12" y2="5" />
+                            <line x1="12" y1="19" x2="12" y2="22" />
+                            <line x1="2" y1="12" x2="5" y2="12" />
+                            <line x1="19" y1="12" x2="22" y2="12" />
+                            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05" />
+                            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07" />
+                            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95" />
+                            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93" />
+                        </svg>
+                        <span class="brand-name-main">RIVEROS</span>
+                        <span class="brand-name-accent">&amp; Co.</span>
+                    </a>
                 </div>
-                <div class="footer-social">
-                    <a href="https://wa.me/56992739909?text=Hola%20Sebastián,%20vi%20tu%20web%20y%20me%20interesa%20una%20consultoría%20de%20datos" class="whatsapp-float" target="_blank" style="position:fixed; width:60px; height:60px; bottom:40px; right:40px; background-color:#25d366; color:#FFF; border-radius:50px; text-align:center; font-size:30px; box-shadow: 2px 2px 3px #999; z-index:100; display: flex; align-items: center; justify-content: center; text-decoration: none;"><i class="fab fa-whatsapp"></i></a>
+                <div class="footer-social" style="display: flex; align-items: center; gap: 16px;">
+                    <a href="https://www.linkedin.com/in/sebastian-riveros-salas" class="social-link" target="_blank"
+                        aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Sebastian-Riveros" class="social-link" target="_blank"
+                        aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.kaggle.com/sebastinriverossalas" class="social-link" target="_blank"
+                        aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+                    <a href="https://wa.me/56992739909?text=Hola%20Sebastián,%20vi%20tu%20web%20y%20me%20interesa%20una%20consultoría%20de%20datos"
+                        class="whatsapp-float" target="_blank"
+                        style="position:fixed; width:60px; height:60px; bottom:40px; right:40px; background-color:#25d366; color:#FFF; border-radius:50px; text-align:center; font-size:30px; box-shadow: 2px 2px 3px #999; z-index:100; display: flex; align-items: center; justify-content: center; text-decoration: none;"><i
+                            class="fab fa-whatsapp"></i></a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 RIVEROS & Co. Todos los derechos reservados.</p>
+                <p>&copy; 2026 RIVEROS &amp; Co. Data Solutions. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
@@ -432,4 +565,5 @@
     <script src="js/main.js"></script>
     <script src="js/contact-form.js"></script>
 </body>
+
 </html>
